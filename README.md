@@ -13,9 +13,9 @@
   <a href="mailto:danyal5345@gmail.com">Email</a>
 </p>
 
-I designed and built attendance, leave, and payroll workflows in Talvynza HRMS with React and FastAPI. A leave request starts in My Space, goes to a manager for review, and stays visible to HR in the same workspace.
+Talvynza is an HR app I built with React and FastAPI. It keeps employee records, attendance, leave requests, and payroll in one place.
 
-## Selected work
+## Projects
 
 <p align="center">
   <a href="https://github.com/DanyalShujaat/talvynza-hrms"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/talvynza-card-still.webp"><img src="assets/talvynza-card-motion.webp" width="395" alt="Talvynza HRMS. Employee records, leave, and payroll."></picture></a>
@@ -26,8 +26,8 @@ I designed and built attendance, leave, and payroll workflows in Talvynza HRMS w
   <a href="https://github.com/DanyalShujaat/epilepsy-signal-lab"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/eeg-card-still.webp"><img src="assets/eeg-card-motion.webp" width="395" alt="Epilepsy Signal Lab. Explore waveforms from 150 EEG recordings."></picture></a>
 </p>
 
-I built **Medica** for my final-year project. It searches a collection of medical PDFs and shows the filenames and page numbers it retrieved for each question, so readers can find the original passages.
+Medica was my final-year project. You can ask it questions about a set of PDFs and see the files and page numbers it found.
 
-**Try the data projects in your browser.** [Compare FIFA 19 player ratings](https://danyalshujaat.github.io/fifa19-player-atlas/) or [explore EEG recordings by stage](https://danyalshujaat.github.io/epilepsy-signal-lab/).
+You can try [Player Atlas](https://danyalshujaat.github.io/fifa19-player-atlas/) and [Signal Lab](https://danyalshujaat.github.io/epilepsy-signal-lab/) right in your browser.
 
-I also worked through [Pixegami's LangChain tutorial](https://github.com/DanyalShujaat/langchain-rag-tutorial), which uses Chroma to search a Markdown book.
+My [LangChain repo](https://github.com/DanyalShujaat/langchain-rag-tutorial) is a fork of Pixegami's tutorial.
