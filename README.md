@@ -1,53 +1,37 @@
-<p align="center">
-  <a href="https://danyalportfolio.netlify.app/">
-    <img src="assets/city-loop.gif" alt="Animated 3D-style city at night with moving light rail and the name Danyal Shujaat" width="100%">
-  </a>
+# Danyal Shujaat
+
+![Animated project map linking HR workflows, web apps, and data exploration](assets/project-map.svg)
+
+I work in product management and have a background in data science. I build web apps for operational work and browser-based tools for exploring data.
+
+[Portfolio](https://danyalportfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/danyal-shujaat-1710abc) · [Email](mailto:danyal5345@gmail.com)
+
+## Applications
+
+<p>
+  <a href="https://github.com/DanyalShujaat/talvynza-hrms"><img width="48%" src="assets/hrms-workflow.svg" alt="Talvynza workflow from recruitment to payroll"></a>
+  <a href="https://github.com/DanyalShujaat/Medica"><img width="48%" src="assets/medica-workflow.svg" alt="Medica workflow from PDF pages to an answer"></a>
 </p>
 
-# Hi, I’m Danyal 👋
+| Project | What you can explore |
+| --- | --- |
+| [Talvynza HRMS](https://github.com/DanyalShujaat/talvynza-hrms) | Employee records, recruitment, attendance, leave, and payroll in one React and FastAPI workspace. |
+| [Medica](https://github.com/DanyalShujaat/Medica) | My final-year project. Ask questions about a set of PDFs and inspect the passages retrieved for each query. |
 
-**Product Manager · Data Scientist · SaaS Builder**
+## Data exploration
 
-I turn complicated workflows into products people can understand and use. My work spans product discovery, experience design, full-stack delivery, and data analysis—especially in HR technology and operational software.
-
-[![Portfolio](https://img.shields.io/badge/Explore_my_portfolio-AB3F17?style=for-the-badge&logo=netlify&logoColor=white)](https://danyalportfolio.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-203C45?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danyal-shujaat-1710abc)
-[![Email](https://img.shields.io/badge/Email_me-4C5452?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danyal5345@gmail.com)
-
-### A little about me
-
-- Product manager at **Veevo Tech**, working where business needs, user journeys, and engineering meet.
-- **BS in Data Science**; currently completing an **MS in Project Management**.
-- Drawn to products that replace scattered processes with clear ownership, connected records, and useful feedback.
-
-## The work in motion
-
-<p align="center">
-  <a href="https://github.com/DanyalShujaat/talvynza-hrms"><img src="assets/product-flow.gif" alt="Animated 3D product workflow showing Discover, Design, and Deliver" width="49%"></a>
-  <a href="https://github.com/DanyalShujaat/epilepsy-signal-lab"><img src="assets/data-observatory.gif" alt="Animated data observatory with moving signal waves and a glass data cube" width="49%"></a>
+<p>
+  <a href="https://danyalshujaat.github.io/fifa19-player-atlas/"><img width="48%" src="assets/player-ratings.svg" alt="FIFA 19 chart comparing overall and potential ratings for three players"></a>
+  <a href="https://danyalshujaat.github.io/epilepsy-signal-lab/"><img width="48%" src="assets/eeg-trace.svg" alt="EEG waveform excerpt with a moving cursor"></a>
 </p>
 
-<p align="center"><sub>Discover the problem → shape the experience → ship and learn.</sub></p>
+- [FIFA 19 Player Atlas](https://github.com/DanyalShujaat/fifa19-player-atlas) lets you filter 18,207 player records and compare overall rating, potential, and age.
+- [Epilepsy Signal Lab](https://github.com/DanyalShujaat/epilepsy-signal-lab) shows waveforms and derived features across 150 EEG recordings. A separate Python script demonstrates classification.
 
-## Selected work
+## Learning
 
-| Project | What it is and what I did |
-| :--- | :--- |
-| **[Talvynza HRMS](https://github.com/DanyalShujaat/talvynza-hrms)** | A connected workspace for the employee lifecycle. I shaped the workflows and built React and FastAPI features for employee records, recruitment, attendance, leave, payroll, tasks, permissions, and audit history. |
-| **[Medica](https://github.com/DanyalShujaat/Medica)** | My final-year medical chatbot project. I built its retrieval-augmented answer flow so questions could be answered with relevant context from source material. |
-| **[Epilepsy Signal Lab](https://github.com/DanyalShujaat/epilepsy-signal-lab)** | An EEG seizure-classification project. I prepared signal data, trained and evaluated a supervised model, and built a visual demo to explain the workflow. [Try the demo →](https://danyalshujaat.github.io/epilepsy-signal-lab/) |
-| **[FIFA 19 Player Atlas](https://github.com/DanyalShujaat/fifa19-player-atlas)** | An exploratory analysis of football player data. I cleaned and explored the dataset with pandas, visualized player attributes, and built an interactive frontend for the findings. [Try the demo →](https://danyalshujaat.github.io/fifa19-player-atlas/) |
+[LangChain RAG Tutorial](https://github.com/DanyalShujaat/langchain-rag-tutorial) is my learning fork of Pixegami's example for indexing and querying a Markdown book with Chroma.
 
-## Where I work best
+## Tools
 
-| Discover | Design | Deliver |
-| :--- | :--- | :--- |
-| User and business problems, requirements, priorities, product direction | Workflows, information architecture, accessible interfaces, useful defaults | React, TypeScript, Python, FastAPI, PostgreSQL, analytics and iteration |
-
-**Also comfortable with:** scikit-learn · pandas · data visualization · RAG workflows · cross-functional delivery
-
----
-
-### Let’s connect
-
-Have a product idea, data problem, or role to discuss? **[Send me a message through my portfolio](https://danyalportfolio.netlify.app/#contact)** or [email me directly](mailto:danyal5345@gmail.com).
+React, TypeScript, Python, FastAPI, PostgreSQL, pandas, scikit-learn, and LangChain.

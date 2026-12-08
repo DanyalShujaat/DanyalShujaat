@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="232" viewBox="0 0 420 232" role="img" aria-labelledby="title">
+<title id="title">FIFA 19 overall and potential ratings</title>
+<style>
+text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.eyebrow{font-size:13px;letter-spacing:2px;font-weight:700;fill:#9ce7dd}
+.label{font-size:17px;font-weight:650;fill:#eaf5ff}
+.sub{font-size:13px;fill:#b4c7d9}
+.motion{animation:reveal 1s ease-out both}
+@keyframes reveal{from{opacity:.25} to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.motion{animation:none}.cursor{display:none}}
+</style>
+<rect x=".5" y=".5" width="419" height="231" rx="16" fill="#0e1c2b" stroke="#30475b"/>
+<text class="eyebrow" x="23" y="33">FIFA 19 PLAYER ATLAS</text>
+<text class="sub" x="23" y="58">Overall and potential ratings</text>
+<g class="motion">
+<text class="label" x="23" y="97" style="font-size:15px">L. Messi</text><line x1="142" y1="92" x2="297" y2="92" stroke="#30475b" stroke-width="6" stroke-linecap="round"/><line x1="142" y1="92" x2="287.70000000000005" y2="92" stroke="#79ebd4" stroke-width="6" stroke-linecap="round"/><circle cx="287.70000000000005" cy="92" r="5" fill="#aabaff" stroke="#0e1c2b" stroke-width="1.5"/><text class="sub" x="317" y="97">94 / 94</text>
+<text class="label" x="23" y="138" style="font-size:15px">K. De Bruyne</text><line x1="142" y1="133" x2="297" y2="133" stroke="#30475b" stroke-width="6" stroke-linecap="round"/><line x1="142" y1="133" x2="283.05" y2="133" stroke="#79ebd4" stroke-width="6" stroke-linecap="round"/><circle cx="284.6" cy="133" r="5" fill="#aabaff" stroke="#0e1c2b" stroke-width="1.5"/><text class="sub" x="317" y="138">91 / 92</text>
+<text class="label" x="23" y="179" style="font-size:15px">J. Sancho</text><line x1="142" y1="174" x2="297" y2="174" stroke="#30475b" stroke-width="6" stroke-linecap="round"/><line x1="142" y1="174" x2="261.35" y2="174" stroke="#79ebd4" stroke-width="6" stroke-linecap="round"/><circle cx="279.95000000000005" cy="174" r="5" fill="#aabaff" stroke="#0e1c2b" stroke-width="1.5"/><text class="sub" x="317" y="179">77 / 89</text>
+</g><path d="M23 208h15" stroke="#79ebd4" stroke-width="4" stroke-linecap="round"/><text class="sub" x="45" y="213">Overall</text><circle cx="117" cy="208" r="4" fill="#aabaff"/><text class="sub" x="129" y="213">Potential</text>
+</svg>

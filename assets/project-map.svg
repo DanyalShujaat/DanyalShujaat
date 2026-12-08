@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="248" viewBox="0 0 900 248" role="img" aria-labelledby="title">
+<title id="title">Danyal Shujaat's project map</title>
+<style>
+text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.eyebrow{font-size:13px;letter-spacing:2px;font-weight:700;fill:#9ce7dd}
+.label{font-size:17px;font-weight:650;fill:#eaf5ff}
+.sub{font-size:13px;fill:#b4c7d9}
+.motion{animation:reveal 1s ease-out both}
+@keyframes reveal{from{opacity:.25} to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.motion{animation:none}.cursor{display:none}}
+</style>
+<rect x=".5" y=".5" width="899" height="247" rx="16" fill="#0e1c2b" stroke="#30475b"/>
+<defs><pattern id="grid" width="29" height="29" patternUnits="userSpaceOnUse"><path d="M29 0H0V29" fill="none" stroke="#24394b" stroke-width="1"/></pattern></defs>
+<rect x="461" y="17" width="418" height="214" rx="12" fill="url(#grid)" opacity=".52"/>
+<path d="M44 69H107" stroke="#79ebd4" stroke-width="3" stroke-linecap="round"/>
+<text class="eyebrow" x="44" y="53">PRODUCT MANAGEMENT / DATA SCIENCE</text>
+<text x="42" y="129" fill="#f3f8fc" font-size="55" font-weight="700" letter-spacing="-1.5">Danyal Shujaat</text>
+<text x="45" y="171" fill="#b4c7d9" font-size="20">Selected projects</text>
+<path d="M456 126 H510 Q530 126 544 67 H585" fill="none" stroke="#79ebd4" stroke-opacity=".45" stroke-width="1.5"/><rect x="585" y="43" width="264" height="48" rx="8" fill="#152638" stroke="#354f64"/><rect x="585" y="57" width="3" height="20" rx="1.5" fill="#79ebd4"/><text class="label" x="604" y="65">HR workflows</text><text class="sub" x="604" y="82">Talvynza HRMS</text><circle class="cursor" r="5" fill="#79ebd4" stroke="#0e1c2b" stroke-width="2"><animateMotion path="M456 126 H510 Q530 126 544 67 H585" dur="3s" begin="0s" repeatCount="2" fill="freeze"/></circle>
+<path d="M456 126 H510 Q530 126 544 126 H585" fill="none" stroke="#aabaff" stroke-opacity=".45" stroke-width="1.5"/><rect x="585" y="102" width="264" height="48" rx="8" fill="#152638" stroke="#354f64"/><rect x="585" y="116" width="3" height="20" rx="1.5" fill="#aabaff"/><text class="label" x="604" y="124">Web apps</text><text class="sub" x="604" y="141">Medica</text><circle class="cursor" r="5" fill="#aabaff" stroke="#0e1c2b" stroke-width="2"><animateMotion path="M456 126 H510 Q530 126 544 126 H585" dur="3.5s" begin="0.35s" repeatCount="2" fill="freeze"/></circle>
+<path d="M456 126 H510 Q530 126 544 185 H585" fill="none" stroke="#f5c98b" stroke-opacity=".45" stroke-width="1.5"/><rect x="585" y="161" width="264" height="48" rx="8" fill="#152638" stroke="#354f64"/><rect x="585" y="175" width="3" height="20" rx="1.5" fill="#f5c98b"/><text class="label" x="604" y="183">Data exploration</text><text class="sub" x="604" y="200">Player Atlas and Signal Lab</text><circle class="cursor" r="5" fill="#f5c98b" stroke="#0e1c2b" stroke-width="2"><animateMotion path="M456 126 H510 Q530 126 544 185 H585" dur="4s" begin="0.7s" repeatCount="2" fill="freeze"/></circle>
+<circle cx="456" cy="126" r="5" fill="#eaf5ff"/>
+
+</svg>

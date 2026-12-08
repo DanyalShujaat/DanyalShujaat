@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="133" viewBox="0 0 590 133" role="img" aria-labelledby="title">
+<title id="title">MEDICA</title>
+<style>
+text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.eyebrow{font-size:13px;letter-spacing:2px;font-weight:700;fill:#9ce7dd}
+.label{font-size:17px;font-weight:650;fill:#eaf5ff}
+.sub{font-size:13px;fill:#b4c7d9}
+.motion{animation:reveal 1s ease-out both}
+@keyframes reveal{from{opacity:.25} to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.motion{animation:none}.cursor{display:none}}
+</style>
+<rect x=".5" y=".5" width="589" height="132" rx="16" fill="#0e1c2b" stroke="#30475b"/>
+<text class="eyebrow" x="23" y="27">MEDICA</text><text class="sub" x="23" y="50">Indexing and retrieval</text>
+<path d="M45 89H544" stroke="#547184" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="23" y="71" width="100" height="36" rx="6" fill="#172c3f" stroke="#3a596d"/><text text-anchor="middle" x="73" y="94" class="label" style="font-size:13px">PDF pages</text>
+<rect x="134" y="71" width="100" height="36" rx="6" fill="#172c3f" stroke="#3a596d"/><text text-anchor="middle" x="184" y="94" class="label" style="font-size:13px">Text chunks</text>
+<rect x="245" y="71" width="100" height="36" rx="6" fill="#172c3f" stroke="#3a596d"/><text text-anchor="middle" x="295" y="94" class="label" style="font-size:13px">Pinecone</text>
+<rect x="356" y="71" width="100" height="36" rx="6" fill="#172c3f" stroke="#3a596d"/><text text-anchor="middle" x="406" y="94" class="label" style="font-size:13px">Retrieval</text>
+<rect x="467" y="71" width="100" height="36" rx="6" fill="#172c3f" stroke="#3a596d"/><text text-anchor="middle" x="517" y="94" class="label" style="font-size:13px">Answer</text>
+<path d="M73 113H517" fill="none" stroke="#305266"/><circle class="cursor" r="4" fill="#79ebd4"><animateMotion path="M73 113H517" dur="4s" repeatCount="2" fill="freeze"/></circle>
+</svg>
