@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/orbit-poster.webp">
+    <img src="assets/orbit-motion.webp" width="100%" alt="An amber ring turns in three dimensions around a faceted core on a dark teal stage">
+  </picture>
+</p>
+
 <h1 align="center">Danyal Shujaat</h1>
 
 <p align="center"><strong>Product management · Data science</strong></p>
@@ -8,33 +15,32 @@
   <a href="mailto:danyal5345@gmail.com"><img src="assets/workbench-email.svg" width="120" height="36" alt="Email"></a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/workbench.webp">
-    <img src="assets/workbench-3d.svg" width="100%" alt="A 3D workbench with glass dashboards, a glowing amber orbit, and a teal waveform">
-  </picture>
-</p>
-
-I work in product management and build tools for HR operations, document search, and data exploration.
-
 ## Selected projects
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/applications.webp" width="408" alt="Layered 3D glass dashboards and amber documents">
-      <h3>Applications</h3>
-      <p><strong><a href="https://github.com/DanyalShujaat/talvynza-hrms">Talvynza HRMS</a></strong><br>Employee records, attendance, leave, and payroll in one workspace.</p>
-      <p><strong><a href="https://github.com/DanyalShujaat/Medica">Medica</a></strong><br>My final-year project for asking questions about PDFs and inspecting the retrieved passages.</p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/data-exploration.webp" width="408" alt="A sculpted teal waveform with amber data points">
-      <h3>Data projects</h3>
-      <p><strong><a href="https://github.com/DanyalShujaat/fifa19-player-atlas">FIFA 19 Player Atlas</a></strong> · <a href="https://danyalshujaat.github.io/fifa19-player-atlas/">Open demo</a><br>Filter 18,207 player records and compare overall rating, potential, and age.</p>
-      <p><strong><a href="https://github.com/DanyalShujaat/epilepsy-signal-lab">Epilepsy Signal Lab</a></strong> · <a href="https://danyalshujaat.github.io/epilepsy-signal-lab/">Open demo</a><br>Inspect waveforms and features from 150 EEG recordings. A separate script demonstrates classification.</p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="#applications">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/applications-poster.webp">
+      <img src="assets/applications-motion.webp" width="48%" alt="Applications. A pulse moves across layered glass dashboards.">
+    </picture>
+  </a>
+  <a href="#data-projects">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/data-poster.webp">
+      <img src="assets/data-motion.webp" width="48%" alt="Data projects. An amber point travels along a jade waveform.">
+    </picture>
+  </a>
+</p>
+
+### Applications
+
+- [Talvynza HRMS](https://github.com/DanyalShujaat/talvynza-hrms) brings employee records, attendance, leave, and payroll into one workspace.
+- [Medica](https://github.com/DanyalShujaat/Medica) is my final-year project for asking questions about PDFs and inspecting the passages it retrieves.
+
+### Data projects
+
+- [FIFA 19 Player Atlas](https://github.com/DanyalShujaat/fifa19-player-atlas) filters 18,207 player records by attributes such as rating, potential, and age. [Explore the atlas](https://danyalshujaat.github.io/fifa19-player-atlas/).
+- [Epilepsy Signal Lab](https://github.com/DanyalShujaat/epilepsy-signal-lab) displays waveforms and features from 150 EEG recordings. A separate Python script demonstrates classification. [Open the signal explorer](https://danyalshujaat.github.io/epilepsy-signal-lab/).
 
 ## Learning
 
