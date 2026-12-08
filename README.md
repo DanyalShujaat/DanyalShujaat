@@ -13,6 +13,8 @@
   <a href="mailto:danyal5345@gmail.com">Email</a>
 </p>
 
+I designed and built attendance, leave, and payroll workflows in Talvynza HRMS with React and FastAPI. A leave request starts in My Space, goes to a manager for review, and stays visible to HR in the same workspace.
+
 ## Selected work
 
 <p align="center">
@@ -24,8 +26,8 @@
   <a href="https://github.com/DanyalShujaat/epilepsy-signal-lab"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/eeg-card-still.webp"><img src="assets/eeg-card-motion.webp" width="395" alt="Epilepsy Signal Lab. Explore waveforms from 150 EEG recordings."></picture></a>
 </p>
 
-**Live demos** · [Player Atlas](https://danyalshujaat.github.io/fifa19-player-atlas/) · [Signal Lab](https://danyalshujaat.github.io/epilepsy-signal-lab/)
+I built **Medica** for my final-year project. It searches a collection of medical PDFs and shows the filenames and page numbers it retrieved for each question, so readers can find the original passages.
 
-I also keep a [learning fork of Pixegami's LangChain tutorial](https://github.com/DanyalShujaat/langchain-rag-tutorial), which uses Chroma to query a Markdown book.
+**Try the data projects in your browser.** [Compare FIFA 19 player ratings](https://danyalshujaat.github.io/fifa19-player-atlas/) or [explore EEG recordings by stage](https://danyalshujaat.github.io/epilepsy-signal-lab/).
 
-**Tools** · React, TypeScript, Python, FastAPI, PostgreSQL, pandas, and scikit-learn
+I also worked through [Pixegami's LangChain tutorial](https://github.com/DanyalShujaat/langchain-rag-tutorial), which uses Chroma to search a Markdown book.
