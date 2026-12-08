@@ -16,32 +16,12 @@
 ## Selected work
 
 <p align="center">
-  <a href="https://github.com/DanyalShujaat/talvynza-hrms">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/talvynza-card-still.webp">
-      <img src="assets/talvynza-card-motion.webp" width="395" alt="Talvynza HRMS. Employee records, leave, and payroll.">
-    </picture>
-  </a>
-  <a href="https://github.com/DanyalShujaat/Medica">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/medica-card-still.webp">
-      <img src="assets/medica-card-motion.webp" width="395" alt="Medica. Search PDFs and inspect retrieved passages.">
-    </picture>
-  </a>
+  <a href="https://github.com/DanyalShujaat/talvynza-hrms"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/talvynza-card-still.webp"><img src="assets/talvynza-card-motion.webp" width="395" alt="Talvynza HRMS. Employee records, leave, and payroll."></picture></a>
+  <a href="https://github.com/DanyalShujaat/Medica"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/medica-card-still.webp"><img src="assets/medica-card-motion.webp" width="395" alt="Medica. Search PDFs and inspect retrieved passages."></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/DanyalShujaat/fifa19-player-atlas">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/atlas-card-still.webp">
-      <img src="assets/atlas-card-motion.webp" width="395" alt="FIFA 19 Player Atlas. Compare ratings across 18,207 players.">
-    </picture>
-  </a>
-  <a href="https://github.com/DanyalShujaat/epilepsy-signal-lab">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/eeg-card-still.webp">
-      <img src="assets/eeg-card-motion.webp" width="395" alt="Epilepsy Signal Lab. Explore waveforms from 150 EEG recordings.">
-    </picture>
-  </a>
+  <a href="https://github.com/DanyalShujaat/fifa19-player-atlas"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/atlas-card-still.webp"><img src="assets/atlas-card-motion.webp" width="395" alt="FIFA 19 Player Atlas. Compare ratings across 18,207 players."></picture></a>
+  <a href="https://github.com/DanyalShujaat/epilepsy-signal-lab"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/eeg-card-still.webp"><img src="assets/eeg-card-motion.webp" width="395" alt="Epilepsy Signal Lab. Explore waveforms from 150 EEG recordings."></picture></a>
 </p>
 
 **Live demos** · [Player Atlas](https://danyalshujaat.github.io/fifa19-player-atlas/) · [Signal Lab](https://danyalshujaat.github.io/epilepsy-signal-lab/)
